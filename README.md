@@ -80,6 +80,7 @@ Every entry can be used for free from a browser. Where a tool needs an account o
 
 ## Multi-Tool Platforms
 
+- [FastaToPDB](https://fastatopdb.com/tools) - Free set of structure prediction, docking preparation, format conversion and structure analysis tools that runs without an account or credits.
 - [Galaxy](https://usegalaxy.org) - Public web platform for building and running analysis workflows from thousands of tools, with most features behind a free account.
 - [ProteinIQ](https://proteiniq.io) - Freemium platform with hundreds of folding, docking and design tools that requires an account and gives monthly free credits.
 
@@ -89,4 +90,4 @@ Contributions are welcome. Read the [contribution guidelines](contributing.md) f
 
 ## Footnotes
 
-The maintainer of this list also runs FastaToPDB. That entry is held to the same rules as every other entry.
+The maintainer of this list also runs FastaToPDB. Its entries are held to the same rules as every other entry.
