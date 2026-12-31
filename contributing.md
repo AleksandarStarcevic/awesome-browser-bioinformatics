@@ -19,6 +19,7 @@ Commercial tools are welcome if they meet these points. Paid-only tools are not.
 - Add one tool per pull request, so each can be checked on its own.
 - Put it in the matching section, in alphabetical order.
 - Use this format: `- [Tool Name](https://link) - Description.`
+- Add the marks from the top of the list right after the link, separated by spaces, when they apply: 🔓 open source, 👤 account needed, 🎓 academic or non-commercial only, 💳 limited free tier with paid plans. For example: `- [Tool Name](https://link) 🔓 👤 - Description.`
 - Link to the page where the tool is used, not to a paper or a news post. Leave off a trailing slash in the link.
 - Write the description as one sentence that starts with a capital letter and ends with a full stop.
 - Say what the tool does, objectively. Leave out marketing words such as "best", "powerful" or "revolutionary", and don't repeat the tool's name in the description.
