@@ -132,7 +132,7 @@ A tool is listed when it runs in a browser or as a web service, can be used for 
 
 ## Contributing
 
-Contributions are welcome. Read the [contribution guidelines](contributing.md) first.
+Contributions are welcome. Suggest a tool with the issue form, or read the [contribution guidelines](contributing.md) and open a pull request.
 
 ## Footnotes
 

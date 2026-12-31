@@ -16,6 +16,8 @@ Commercial tools are welcome if they meet these points. Paid-only tools are not.
 
 ## How to add an entry
 
+The quickest way is the **Suggest a tool** form under Issues, which asks for everything below. You can also open a pull request yourself.
+
 - Add one tool per pull request, so each can be checked on its own.
 - Put it in the matching section, in alphabetical order.
 - Use this format: `- [Tool Name](https://link) - Description.`

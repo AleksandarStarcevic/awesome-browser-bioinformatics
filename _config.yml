@@ -1,0 +1,6 @@
+title: Awesome Browser Bioinformatics
+description: A curated list of free tools for protein structures, docking and sequences that run in a web browser or as a web service, with nothing to install.
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
