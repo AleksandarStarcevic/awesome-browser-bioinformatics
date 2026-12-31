@@ -1,0 +1,70 @@
+name: Suggest a tool
+description: Propose a free tool that runs in a web browser or as a web service.
+title: "Add: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the suggestion. A tool fits the list when it runs in a browser or as a web service with nothing to install, can be used for free, and works today.
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link to the page where the tool is used
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Structure Viewers
+        - Structure Prediction
+        - Structure Search and Comparison
+        - Structure Analysis and Validation
+        - Docking and Ligands
+        - Sequence Analysis
+        - Format Conversion and Preparation
+        - Databases
+        - Multi-Tool Platforms
+        - Not sure
+    validations:
+      required: true
+  - type: checkboxes
+    id: marks
+    attributes:
+      label: Marks that apply
+      options:
+        - label: "🔓 Source code is published under an open license"
+        - label: "👤 A free account or registration is needed"
+        - label: "🎓 Free use is limited to academic or non-commercial users"
+        - label: "💳 The free tier has usage limits, and paid plans exist"
+  - type: textarea
+    id: description
+    attributes:
+      label: One-sentence description
+      description: What the tool does, objectively, without its name or marketing words.
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: How you checked that it works
+      description: For example, the example job or file you ran and when.
+    validations:
+      required: true
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Are you involved with this tool?
+      options:
+        - "No"
+        - "Yes, I build or work on it"
+    validations:
+      required: true
