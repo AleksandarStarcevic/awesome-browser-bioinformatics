@@ -87,6 +87,7 @@ A tool is listed when it runs in a browser or as a web service, can be used for 
 - [EMBOSS Needle](https://www.ebi.ac.uk/jdispatcher/psa/emboss_needle) 🔓 - Optimal global pairwise alignment of two protein or nucleotide sequences.
 - [Expasy ProtParam](https://web.expasy.org/protparam) - Computes molecular weight, pI, extinction coefficient, instability index and GRAVY from a sequence.
 - [Expasy Translate](https://web.expasy.org/translate) - Translates DNA or RNA into protein in all six reading frames.
+- [IGV-Web](https://igv.org/app) 🔓 - Genome browser for alignments, variants and annotation tracks from local or remote files.
 - [InterPro](https://www.ebi.ac.uk/interpro) 🔓 - Classifies proteins into families, including Pfam, and predicts domains and sites, with sequence search by InterProScan.
 - [IUPred3](https://iupred3.elte.hu) - Predicts intrinsically disordered regions and disordered binding regions from an amino acid sequence.
 - [MUSCLE](https://www.ebi.ac.uk/jdispatcher/msa/muscle) - Multiple sequence alignment by progressive alignment and iterative refinement on the EMBL-EBI Job Dispatcher.
@@ -121,10 +122,12 @@ A tool is listed when it runs in a browser or as a web service, can be used for 
 
 ## Multi-Tool Platforms
 
+- [biowasm](https://biowasm.com) 🔓 - WebAssembly builds of samtools, fastp, seqtk, minimap2 and over 100 other genomics tools that run on your own computer, each with a runnable example.
 - [FastaToPDB](https://fastatopdb.com/tools) - Free set of structure prediction, docking preparation, format conversion and structure analysis tools that runs without an account or credits.
 - [Galaxy](https://usegalaxy.org) 🔓 👤 - Public web platform for building and running analysis workflows from thousands of tools.
 - [MPI Bioinformatics Toolkit](https://toolkit.tuebingen.mpg.de) 🔓 - Sequence search, alignment, structure prediction and classification services, including HHblits, HMMER and CLANS.
 - [ProteinIQ](https://proteiniq.io) 👤 💳 - Hundreds of folding, docking and design tools with monthly free credits.
+- [sandbox.bio](https://sandbox.bio) 🔓 - Interactive tutorials with a command-line terminal that runs samtools, bedtools and other tools inside the browser.
 - [Tamarind Bio](https://app.tamarind.bio) 👤 💳 - No-code platform for protein folding, design, docking and molecular dynamics models, with a monthly free job quota.
 
 ## Contributing
